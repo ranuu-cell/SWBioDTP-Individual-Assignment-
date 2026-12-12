@@ -68,6 +68,8 @@ The notebook follows these main stages:
 - Seaborn
 - Scikit-learn
 
+The diabetes dataset itself is loaded directly through Scikit-learn, so no separate download is required.
+
 **Running the analysis**
 1. Open the notebook in Google
    Colab or a local Jupyter
